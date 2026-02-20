@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "title": "Remote Jobs Greece - Find Remote Work from Greece",
+    "description": "Discover remote job opportunities available to professionals in Greece. Updated daily from top job boards."
+  },
+  "nav": {
+    "home": "Home",
+    "jobs": "Jobs",
+    "categories": "Categories"
+  },
+  "common": {
+    "search": "Search jobs...",
+    "allCategories": "All Categories",
+    "allTypes": "All Types",
+    "apply": "Apply Now",
+    "postedAgo": "{time} ago",
+    "noResults": "No jobs found matching your criteria.",
+    "loadMore": "Load More",
+    "worldwide": "Worldwide",
+    "remote": "Remote",
+    "jobsCount": "{count, plural, =0 {No jobs} =1 {1 job} other {# jobs}}",
+    "perYear": "/year",
+    "perMonth": "/month",
+    "perHour": "/hour"
+  },
+  "home": {
+    "hero": "Find Your Next Remote Job from Greece",
+    "heroSubtitle": "Curated remote positions from top job boards, updated daily.",
+    "latestJobs": "Latest Remote Jobs",
+    "viewAll": "View All Jobs",
+    "topCategories": "Browse by Category"
+  },
+  "job": {
+    "description": "Job Description",
+    "salary": "Salary",
+    "type": "Job Type",
+    "experience": "Experience Level",
+    "location": "Location",
+    "applyExternal": "Apply on {source}",
+    "sourceAttribution": "Found on {source}",
+    "postedOn": "Posted on {date}",
+    "share": "Share this job",
+    "backToJobs": "Back to Jobs",
+    "similarJobs": "Similar Jobs"
+  },
+  "filters": {
+    "search": "Search",
+    "category": "Category",
+    "jobType": "Job Type",
+    "experienceLevel": "Experience Level",
+    "fullTime": "Full-time",
+    "partTime": "Part-time",
+    "contract": "Contract",
+    "freelance": "Freelance",
+    "internship": "Internship",
+    "entry": "Entry Level",
+    "mid": "Mid Level",
+    "senior": "Senior",
+    "lead": "Lead",
+    "clearAll": "Clear Filters",
+    "results": "{count, plural, =0 {No results} =1 {1 result} other {# results}}"
+  },
+  "footer": {
+    "description": "Aggregating remote job opportunities for professionals in Greece.",
+    "sources": "Job Sources",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "language": "Language",
+    "copyright": "© {year} Remote Jobs Greece"
+  }
+}
